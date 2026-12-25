@@ -11,12 +11,11 @@
 <div class="fondo" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 
 <header class="nav glass">
-  <a class="marca" href="#inicio" aria-label="Inicio">AV</a>
+  <a class="marca" href="index.html" aria-label="Inicio">AV</a>
   <nav>
-    <a href="#inicio">Inicio</a>
-    <a href="#curriculum">Currículum</a>
-    <a href="#trabajos">Trabajos</a>
-    <a href="#contacto">Contacto</a>
+    <a href="index.html" aria-current="page">Inicio</a>
+    <a href="trabajos.html">Trabajos</a>
+    <a href="contacto.html">Contacto</a>
   </nav>
 </header>
 
@@ -27,7 +26,7 @@
       <h1>Antonio<br>Villasuso</h1>
       <p class="lead">Graduado en Comunicación Digital y Periodismo y estudiante del Máster en Marketing Digital de ESIC.</p>
       <div class="botones">
-        <a class="btn primario" href="#trabajos">Ver trabajos</a>
+        <a class="btn primario" href="trabajos.html">Ver trabajos</a>
         <a class="btn glass" href="cv/CV_Antonio_Villasuso.pdf" download>Descargar CV</a>
       </div>
     </div>
@@ -94,29 +93,10 @@
       </div>
     </div>
   </section>
-
-  <section id="trabajos">
-    <h2>Trabajos</h2>
-    <p class="sub">Proyectos de la universidad y del máster.</p>
-    <div class="filtros glass" role="group" aria-label="Filtrar trabajos">
-      <button data-filtro="todos" aria-pressed="true">Todos</button>
-      <button data-filtro="Universidad" aria-pressed="false">Universidad</button>
-      <button data-filtro="Máster" aria-pressed="false">Máster</button>
-    </div>
-    <div id="lista" class="rejilla"></div>
-    <p id="vacio" class="card glass" hidden>Próximamente habrá trabajos en este apartado.</p>
-  </section>
-
-  <section id="contacto" class="card glass contacto">
-    <h2>¿Hablamos?</h2>
-    <p>Puedes escribirme a mi correo.</p>
-    <a class="btn primario" href="mailto:villasusoantonio@gmail.com">villasusoantonio@gmail.com</a>
-  </section>
 </main>
 
 <footer>© <span id="anio">2026</span> Antonio Villasuso</footer>
 
-<script src="trabajos.js"></script>
 <script src="script.js"></script>
 </body>
 </html>

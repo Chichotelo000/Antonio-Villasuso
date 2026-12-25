@@ -1,1 +1,10 @@
-const lista=document.getElementById('lista');const vacio=document.getElementById('vacio');function crear(tag,txt,cls){const e=document.createElement(tag);if(txt)e.textContent=txt;if(cls)e.className=cls;return e}function pintar(f){const items=TRABAJOS.filter(t=>f==='todos'||t.categoria===f);lista.replaceChildren(...items.map(t=>{const c=crear('article','','card glass trabajo');c.append(crear('span',t.categoria,'chip'),crear('h3',t.titulo),crear('p',t.descripcion));if(t.archivo){const a=crear('a','Abrir trabajo →','enlace');a.href=t.archivo;a.target='_blank';a.rel='noopener';c.append(a)}return c}));vacio.hidden=items.length>0}document.querySelectorAll('.filtros button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filtros button').forEach(x=>x.setAttribute('aria-pressed',x===b));pintar(b.dataset.filtro)}));pintar('todos');document.getElementById('anio').textContent=new Date().getFullYear();
+document.getElementById('anio').textContent = new Date().getFullYear();
+
+// Brillo que sigue al cursor sobre las superficies de cristal
+document.addEventListener('pointermove', e => {
+  const el = e.target.closest('.glass');
+  if (!el) return;
+  const r = el.getBoundingClientRect();
+  el.style.setProperty('--x', `${e.clientX - r.left}px`);
+  el.style.setProperty('--y', `${e.clientY - r.top}px`);
+});
