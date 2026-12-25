@@ -1,7 +1,122 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Antonio Villasuso · Marketing digital y comunicación</title><meta name="description" content="Portfolio y currículum de Antonio Villasuso."><link rel="stylesheet" href="styles.css"></head>
-<body><div class="fondo" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-<header class="nav glass"><a class="marca" href="#inicio">AV</a><nav><a href="#inicio">Inicio</a><a href="#curriculum">Currículum</a><a href="#trabajos">Trabajos</a><a href="#contacto">Contacto</a></nav></header>
-<main><section id="inicio" class="hero glass"><div class="hero-texto"><p class="etiqueta">Marketing digital y comunicación · Madrid</p><h1>Antonio<br>Villasuso</h1><p class="lead">Graduado en Comunicación Digital y Periodismo y estudiante del Máster en Marketing Digital de ESIC.</p><div class="botones"><a class="btn primario" href="#trabajos">Ver trabajos</a><a class="btn glass" href="cv/CV_Antonio_Villasuso.pdf" download>Descargar CV</a></div></div><div class="hero-foto"><img src="assets/foto.webp" alt="Retrato de Antonio Villasuso"></div></section>
-<section id="curriculum"><h2>Currículum</h2><article class="card glass"><h3>Perfil profesional</h3><p>Graduado en Comunicación Digital y Periodismo y estudiante del Máster en Marketing Digital de ESIC, con interés en estrategia de marca, contenidos, tendencias, social media e investigación de mercado.</p></article><div class="rejilla cv"><article class="card glass"><h3>Experiencia</h3><ol class="linea"><li><time>Mar 2026 – Jun 2026</time><h4>SCOPEN · Research &amp; Studies</h4><p>Colaboración en Agency Scope 2026, contacto con anunciantes y agencias, investigación y análisis de tendencias.</p></li><li><time>Jun 2025 – Mar 2026</time><h4>Mediaset España · Comunicación Interna y Externa</h4><p>Redacción de artículos y contenidos corporativos, apoyo en redes sociales, fotografía, archivo y coordinación con medios.</p></li><li><time>Mar 2025 – Jun 2025</time><h4>SCOPEN · Research &amp; Studies</h4><p>Colaboración en Influence Scope 2025 y tareas de investigación.</p></li><li><time>Ene 2025 – Mar 2025</time><h4>POCO2H · Marketing Digital</h4><p>Actualización web, creación de contenidos, edición de vídeo y uso de IA generativa.</p></li></ol></article><div class="columna"><article class="card glass"><h3>Formación</h3><h4>Máster en Marketing Digital</h4><p>ESIC Business &amp; Marketing School · 2026 – actualidad</p><h4>Doble Grado en Comunicación Digital y Periodismo</h4><p>Universidad CEU San Pablo · 2021 – 2026</p></article><article class="card glass"><h3>Idiomas</h3><p>Español nativo · Gallego C2 · Inglés B2 Cambridge · Francés básico</p></article><article class="card glass"><h3>Herramientas</h3><ul class="chips"><li>Meta Business Suite</li><li>Google Analytics</li><li>Excel</li><li>InDesign</li><li>Canva</li><li>Figma</li><li>Premiere Pro</li><li>CapCut</li><li>PowerPoint</li><li>Datawrapper</li><li>IA generativa</li></ul></article></div></div></section>
-<section id="trabajos"><h2>Trabajos</h2><p class="sub">Proyectos de la universidad y del máster.</p><div class="filtros glass"><button data-filtro="todos" aria-pressed="true">Todos</button><button data-filtro="Universidad" aria-pressed="false">Universidad</button><button data-filtro="Máster" aria-pressed="false">Máster</button></div><div id="lista" class="rejilla"></div><p id="vacio" class="card glass" hidden>Próximamente habrá trabajos en este apartado.</p></section><section id="contacto" class="card glass contacto"><h2>¿Hablamos?</h2><p>Puedes escribirme a mi correo.</p><a class="btn primario" href="mailto:villasusoantonio@gmail.com">villasusoantonio@gmail.com</a></section></main><footer>© <span id="anio">2026</span> Antonio Villasuso</footer><script src="trabajos.js"></script><script src="script.js"></script></body></html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antonio Villasuso · Marketing digital y comunicación</title>
+<meta name="description" content="Portfolio y currículum de Antonio Villasuso: marketing digital, comunicación e investigación.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="fondo" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+<header class="nav glass">
+  <a class="marca" href="#inicio" aria-label="Inicio">AV</a>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#curriculum">Currículum</a>
+    <a href="#trabajos">Trabajos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<main>
+  <section id="inicio" class="hero glass">
+    <div class="hero-texto">
+      <p class="etiqueta">Marketing digital y comunicación · Madrid</p>
+      <h1>Antonio<br>Villasuso</h1>
+      <p class="lead">Graduado en Comunicación Digital y Periodismo y estudiante del Máster en Marketing Digital de ESIC.</p>
+      <div class="botones">
+        <a class="btn primario" href="#trabajos">Ver trabajos</a>
+        <a class="btn glass" href="cv/CV_Antonio_Villasuso.pdf" download>Descargar CV</a>
+      </div>
+    </div>
+    <div class="hero-foto"><img src="assets/foto.webp" alt="Retrato de Antonio Villasuso"></div>
+  </section>
+
+  <section id="curriculum">
+    <h2>Currículum</h2>
+    <article class="card glass ancha">
+      <h3>Perfil profesional</h3>
+      <p>Graduado en Comunicación Digital y Periodismo y estudiante del Máster en Marketing Digital de ESIC, con experiencia en investigación, comunicación corporativa y marketing digital. Interés en estrategia de marca, contenidos, tendencias, social media e investigación de mercado.</p>
+    </article>
+
+    <div class="rejilla cv">
+      <article class="card glass">
+        <h3>Experiencia</h3>
+        <ol class="linea">
+          <li>
+            <time>Mar 2026 – Jun 2026</time>
+            <h4>SCOPEN · Research &amp; Studies</h4>
+            <ul><li>Colaboración en Agency Scope 2026.</li><li>Contacto con anunciantes y agencias.</li><li>Apoyo en investigación, análisis de tendencias y estudios del sector.</li></ul>
+          </li>
+          <li>
+            <time>Jun 2025 – Mar 2026</time>
+            <h4>Mediaset España · Comunicación Interna y Externa</h4>
+            <ul><li>Redacción de artículos y contenidos corporativos.</li><li>Apoyo en contenidos para redes sociales.</li><li>Fotografía y gestión de archivo.</li><li>Coordinación con medios.</li></ul>
+          </li>
+          <li>
+            <time>Mar 2025 – Jun 2025</time>
+            <h4>SCOPEN · Research &amp; Studies</h4>
+            <ul><li>Colaboración en Influence Scope 2025 y apoyo en tareas de investigación.</li></ul>
+          </li>
+          <li>
+            <time>Ene 2025 – Mar 2025</time>
+            <h4>POCO2H · Becario de Marketing Digital</h4>
+            <ul><li>Actualización web.</li><li>Creación de contenidos digitales y edición de vídeo.</li><li>Uso de IA generativa y asistentes virtuales.</li></ul>
+          </li>
+        </ol>
+      </article>
+
+      <div class="columna">
+        <article class="card glass">
+          <h3>Formación</h3>
+          <h4>Máster en Marketing Digital</h4>
+          <p>ESIC Business &amp; Marketing School<br><time>2026 – actualidad</time></p>
+          <h4>Doble Grado en Comunicación Digital y Periodismo</h4>
+          <p>Universidad CEU San Pablo<br><time>2021 – 2026</time></p>
+        </article>
+        <article class="card glass">
+          <h3>Idiomas</h3>
+          <dl>
+            <div><dt>Español</dt><dd>Nativo</dd></div>
+            <div><dt>Gallego</dt><dd>C2</dd></div>
+            <div><dt>Inglés</dt><dd>B2 Cambridge</dd></div>
+            <div><dt>Francés</dt><dd>Básico</dd></div>
+          </dl>
+        </article>
+        <article class="card glass">
+          <h3>Herramientas</h3>
+          <ul class="chips">
+            <li>Meta Business Suite</li><li>Google Analytics</li><li>Excel</li><li>InDesign</li><li>Canva</li><li>Figma</li><li>Premiere Pro</li><li>CapCut</li><li>PowerPoint</li><li>Datawrapper</li><li>IA generativa</li><li>Asistentes virtuales</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="trabajos">
+    <h2>Trabajos</h2>
+    <p class="sub">Proyectos de la universidad y del máster.</p>
+    <div class="filtros glass" role="group" aria-label="Filtrar trabajos">
+      <button data-filtro="todos" aria-pressed="true">Todos</button>
+      <button data-filtro="Universidad" aria-pressed="false">Universidad</button>
+      <button data-filtro="Máster" aria-pressed="false">Máster</button>
+    </div>
+    <div id="lista" class="rejilla"></div>
+    <p id="vacio" class="card glass" hidden>Próximamente habrá trabajos en este apartado.</p>
+  </section>
+
+  <section id="contacto" class="card glass contacto">
+    <h2>¿Hablamos?</h2>
+    <p>Puedes escribirme a mi correo.</p>
+    <a class="btn primario" href="mailto:villasusoantonio@gmail.com">villasusoantonio@gmail.com</a>
+  </section>
+</main>
+
+<footer>© <span id="anio">2026</span> Antonio Villasuso</footer>
+
+<script src="trabajos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
