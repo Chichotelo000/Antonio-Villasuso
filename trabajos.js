@@ -1,0 +1,1 @@
+const TRABAJOS=[{titulo:"Planazo con sabor a Galicia",categoria:"Universidad",descripcion:"TFG: plan integrado de comunicación y marketing para acercar la gastronomía gallega a la Generación Z. Incluye análisis, concepto creativo, influencer marketing, social media, publicidad y KPIs.",archivo:""}];
