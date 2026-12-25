@@ -1,0 +1,2 @@
+// Añade tus proyectos en esta lista. Sube antes cada archivo a la carpeta trabajos/.
+const TRABAJOS=[{titulo:"Planazo con sabor a Galicia",categoria:"Universidad",descripcion:"TFG: plan integrado de comunicación y marketing para promover la gastronomía local gallega entre la Generación Z. Incluye análisis de la competencia, concepto creativo e identidad, influencer marketing, social media, paid media, publicidad exterior, presupuesto y KPIs.",archivo:""}];
