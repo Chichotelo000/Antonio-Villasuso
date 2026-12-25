@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trabajos · Antonio Villasuso</title>
-<meta name="description" content="Portfolio y currículum de Antonio Villasuso: marketing digital, comunicación e investigación.">
+<meta name="description" content="Selección de proyectos universitarios y trabajos del Máster en Marketing Digital de Antonio Villasuso.">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -19,21 +19,49 @@
   </nav>
 </header>
 
-<main>
-  <section class="pagina">
-    <h1 class="titulo">Trabajos</h1>
-    <p class="sub">Elige una etapa.</p>
-    <div class="categorias">
-      <a class="card glass categoria" href="#universidad"><h2>Universidad</h2><p>Doble Grado · CEU San Pablo</p></a>
-      <a class="card glass categoria" href="#master"><h2>Máster</h2><p>Marketing Digital · ESIC</p></a>
+<main class="trabajos-main">
+  <section class="pagina trabajos-pagina">
+    <div class="trabajos-intro">
+      <p class="etiqueta">Portfolio académico</p>
+      <h1 class="titulo">Mis trabajos<span>.</span></h1>
+      <p class="sub trabajos-sub">Una selección de proyectos, estrategias y piezas desarrolladas durante mi formación universitaria y el Máster en Marketing Digital.</p>
     </div>
-    <div id="lista" class="rejilla" aria-live="polite"></div>
-    <p id="estado" class="card glass" hidden></p>
+
+    <div class="portfolio-controles" role="group" aria-label="Filtrar trabajos">
+      <button class="filtro activo" type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+      <button class="filtro" type="button" data-filtro="universidad" aria-pressed="false">Universidad</button>
+      <button class="filtro" type="button" data-filtro="master" aria-pressed="false">Máster</button>
+    </div>
+
+    <div class="portfolio-cabecera">
+      <div>
+        <h2 id="portfolio-titulo">Todos los proyectos</h2>
+        <p id="portfolio-descripcion">Proyectos de la universidad y del máster, reunidos en un mismo espacio.</p>
+      </div>
+      <span id="contador-trabajos" class="contador">Cargando proyectos…</span>
+    </div>
+
+    <div id="lista" class="portfolio-grid" aria-live="polite">
+      <div class="portfolio-vacio glass">Cargando proyectos…</div>
+    </div>
+    <p id="estado" class="portfolio-estado" role="status" hidden></p>
+
+    <section class="como-subir glass">
+      <div>
+        <p class="etiqueta">El portfolio sigue creciendo</p>
+        <h2>¿Nuevo proyecto?</h2>
+        <p>Para añadir un trabajo, sube el archivo a la carpeta correspondiente. Aparecerá automáticamente aquí, con su enlace para consultarlo.</p>
+      </div>
+      <div class="subir-acciones">
+        <a class="btn primario" href="https://github.com/Chichotelo000/Antonio-Villasuso/upload/main/trabajos/universidad" target="_blank" rel="noopener">Añadir trabajo de Universidad ↗</a>
+        <a class="btn glass" href="https://github.com/Chichotelo000/Antonio-Villasuso/upload/main/trabajos/master" target="_blank" rel="noopener">Añadir trabajo de Máster ↗</a>
+      </div>
+      <p class="nota-subida">Formatos recomendados: PDF, PPTX, DOCX, JPG y PNG. Pon un nombre claro al archivo antes de subirlo.</p>
+    </section>
   </section>
 </main>
 
 <footer>© <span id="anio">2026</span> Antonio Villasuso</footer>
-
 <script src="trabajos.js"></script>
 <script src="galeria.js"></script>
 <script src="script.js"></script>
